@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Connected · Last Quarter</title><meta name="referrer" content="no-referrer"><link rel="stylesheet" href="../style.css"></head>
+<body><main><h1>Almost done</h1><p id="msg">Copy the full address below and paste it back into the Claude chat.</p>
+<textarea id="u" readonly style="width:100%;height:120px;background:#16233A;color:#F5F1E8;border:2px solid #F0A83A;border-radius:10px;padding:10px;font:14px monospace"></textarea>
+<p><button id="c" style="background:#F0A83A;color:#0F1A2E;border:0;border-radius:10px;padding:12px 20px;font-weight:800;font-size:16px;cursor:pointer">Copy</button></p>
+<p style="color:#96A5BC;font-size:14px">This page does not store or send anything; the code stays in your browser until you paste it.</p></main>
+<script>const u=document.getElementById('u');u.value=location.href;if(!/[?&]code=/.test(location.search)){document.getElementById('msg').textContent='No sign-in code found in this address.'}
+document.getElementById('c').onclick=()=>{u.select();try{navigator.clipboard.writeText(u.value)}catch(e){document.execCommand('copy')}document.getElementById('c').textContent='Copied'}</script></body></html>
